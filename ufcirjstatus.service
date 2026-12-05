@@ -1,0 +1,16 @@
+[Unit]
+Description=UFCIRJ Status
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=dietpi
+Group=dietpi
+WorkingDirectory=/mnt/dietpi_userdata/ufcirjstauts/ufcirjstatus
+ExecStart=/mnt/dietpi_userdata/ufcirjstauts/ufcirjstatus/job
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
