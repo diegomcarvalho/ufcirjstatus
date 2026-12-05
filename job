@@ -1,6 +1,6 @@
 #!/bin/bash
 
-source /root/kuma/bin/activate
+source /mnt/dietpi_userdata/ufcirjstauts/kuma/bin/activate
 
 D=`date -R`
 
