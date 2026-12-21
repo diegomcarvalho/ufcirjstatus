@@ -365,21 +365,21 @@ footer {
     </header>
 
     <main class="container">
-        <section class="resumo indisponivel"
+        <section class="resumo verificacao"
                  aria-labelledby="titulo-resumo">
             <div class="resumo-linha">
                 <div class="resumo-icone" aria-hidden="true">
-                    ×
+                    …
                 </div>
                 <div>
-                    <h2 id="titulo-resumo">Há sistemas indisponíveis</h2>
-                    <p>Consulte os cartões abaixo para identificar os serviços afetados.</p>
+                    <h2 id="titulo-resumo">Há sistemas com estado a confirmar</h2>
+                    <p>Alguns serviços estão em verificação ou sem informação disponível.</p>
                 </div>
             </div>
 
             <div class="atualizacao">
                 Consulta concluída em
-                <time datetime="2026-12-21T12:18:42.864249-03:00">21/12/2026 às 12:18:42</time>
+                <time datetime="2026-12-21T12:22:05.678948-03:00">21/12/2026 às 12:22:05</time>
                 · Horário de Brasília
             </div>
         </section>
@@ -387,12 +387,12 @@ footer {
         <section class="indicadores" aria-label="Resumo por situação">
             
         <div class="indicador operacional">
-            <strong>3</strong>
+            <strong>6</strong>
             <span>Operacional</span>
         </div>
         
         <div class="indicador indisponivel">
-            <strong>8</strong>
+            <strong>0</strong>
             <span>Indisponível</span>
         </div>
         
@@ -407,7 +407,7 @@ footer {
         </div>
         
         <div class="indicador desconhecido">
-            <strong>0</strong>
+            <strong>5</strong>
             <span>Sem informação</span>
         </div>
         
@@ -421,92 +421,70 @@ footer {
 
             <div class="sistemas">
                 
-        <article class="sistema indisponivel">
+        <article class="sistema desconhecido">
             <span class="selo">
                 <span class="selo-icone" aria-hidden="true">
-                    ×
+                    ?
                 </span>
-                Indisponível
-            </span>
-            <h3>acrux.eic.cefet-rj.br</h3>
-            <p>O monitoramento identificou indisponibilidade.</p>
-        </article>
-        
-        <article class="sistema indisponivel">
-            <span class="selo">
-                <span class="selo-icone" aria-hidden="true">
-                    ×
-                </span>
-                Indisponível
+                Sem informação
             </span>
             <h3>aldebaran.eic.cefet-rj.br</h3>
-            <p>O monitoramento identificou indisponibilidade.</p>
+            <p>Não foi possível obter o estado deste sistema.</p>
         </article>
         
-        <article class="sistema indisponivel">
+        <article class="sistema desconhecido">
             <span class="selo">
                 <span class="selo-icone" aria-hidden="true">
-                    ×
+                    ?
                 </span>
-                Indisponível
+                Sem informação
             </span>
             <h3>canopus.eic.cefet-rj.br</h3>
-            <p>O monitoramento identificou indisponibilidade.</p>
+            <p>Não foi possível obter o estado deste sistema.</p>
         </article>
         
-        <article class="sistema indisponivel">
+        <article class="sistema desconhecido">
             <span class="selo">
                 <span class="selo-icone" aria-hidden="true">
-                    ×
+                    ?
                 </span>
-                Indisponível
-            </span>
-            <h3>Mapmob</h3>
-            <p>O monitoramento identificou indisponibilidade.</p>
-        </article>
-        
-        <article class="sistema indisponivel">
-            <span class="selo">
-                <span class="selo-icone" aria-hidden="true">
-                    ×
-                </span>
-                Indisponível
+                Sem informação
             </span>
             <h3>regulus.eic.cefet-rj.br</h3>
-            <p>O monitoramento identificou indisponibilidade.</p>
+            <p>Não foi possível obter o estado deste sistema.</p>
         </article>
         
-        <article class="sistema indisponivel">
+        <article class="sistema desconhecido">
             <span class="selo">
                 <span class="selo-icone" aria-hidden="true">
-                    ×
+                    ?
                 </span>
-                Indisponível
+                Sem informação
             </span>
             <h3>Rigel</h3>
-            <p>O monitoramento identificou indisponibilidade.</p>
+            <p>Não foi possível obter o estado deste sistema.</p>
         </article>
         
-        <article class="sistema indisponivel">
+        <article class="sistema desconhecido">
             <span class="selo">
                 <span class="selo-icone" aria-hidden="true">
-                    ×
+                    ?
                 </span>
-                Indisponível
-            </span>
-            <h3>rukbat.eic.cefet-rj.br</h3>
-            <p>O monitoramento identificou indisponibilidade.</p>
-        </article>
-        
-        <article class="sistema indisponivel">
-            <span class="selo">
-                <span class="selo-icone" aria-hidden="true">
-                    ×
-                </span>
-                Indisponível
+                Sem informação
             </span>
             <h3>Sirrah</h3>
-            <p>O monitoramento identificou indisponibilidade.</p>
+            <p>Não foi possível obter o estado deste sistema.</p>
+        </article>
+        
+        <article class="sistema operacional">
+            <span class="selo">
+                <span class="selo-icone" aria-hidden="true">
+                    ✓
+                </span>
+                Operacional
+            </span>
+            <h3>acrux.eic.cefet-rj.br</h3>
+            <p>Sistema respondendo normalmente.</p>
         </article>
         
         <article class="sistema operacional">
@@ -539,6 +517,28 @@ footer {
                 Operacional
             </span>
             <h3>GPON Home Gateway</h3>
+            <p>Sistema respondendo normalmente.</p>
+        </article>
+        
+        <article class="sistema operacional">
+            <span class="selo">
+                <span class="selo-icone" aria-hidden="true">
+                    ✓
+                </span>
+                Operacional
+            </span>
+            <h3>Mapmob</h3>
+            <p>Sistema respondendo normalmente.</p>
+        </article>
+        
+        <article class="sistema operacional">
+            <span class="selo">
+                <span class="selo-icone" aria-hidden="true">
+                    ✓
+                </span>
+                Operacional
+            </span>
+            <h3>rukbat.eic.cefet-rj.br</h3>
             <p>Sistema respondendo normalmente.</p>
         </article>
         
